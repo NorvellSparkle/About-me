@@ -1315,13 +1315,13 @@
 
                     <article class="project-card">
                         <div class="project-visual" aria-label="Tennis game preview">
-                            <button class="game-launcher" type="button" data-project-id="1270455754" data-title="Play Tennis on Scratch">
+                            <button class="game-launcher" type="button" data-project-id="1396308179" data-title="Play Tennis on Scratch">
                                 <img src="tennis-preview.png" alt="" width="432" height="324" loading="lazy" decoding="async" />
                                 <span>Play Tennis ↗</span>
                             </button>
                             <p class="game-status" aria-live="polite"></p>
                             <noscript>
-                                <iframe src="https://scratch.mit.edu/projects/1270455754/embed" title="Play Tennis on Scratch" width="485" height="402" loading="lazy" allowfullscreen></iframe>
+                                <iframe src="https://scratch.mit.edu/projects/1396308179/embed" allowtransparency="true" width="485" height="402" frameborder="0" scrolling="no" allowfullscreen></iframe>
                             </noscript>
                         </div>
                         <div class="project-content">
@@ -1331,7 +1331,7 @@
                                 <span class="project-tag">SPORTS</span>
                             </div>
                             <p>A tennis game experiment with a scoring glitch I haven’t solved yet. I left it in as part of the project’s story.</p>
-                            <a class="project-open-link" href="https://scratch.mit.edu/projects/1270455754/" target="_blank" rel="noopener noreferrer">Play Tennis on Scratch <span aria-hidden="true">↗</span></a>
+                            <a class="project-open-link" href="https://scratch.mit.edu/projects/1396308179/" target="_blank" rel="noopener noreferrer">Play Tennis on Scratch <span aria-hidden="true">↗</span></a>
                         </div>
                     </article>
                 </div>
@@ -1354,6 +1354,7 @@
                 frame.loading = "eager";
                 frame.allowFullscreen = true;
                 frame.setAttribute("allowtransparency", "true");
+                frame.setAttribute("frameborder", "0");
                 frame.setAttribute("scrolling", "no");
                 status.textContent = "Loading the Scratch player.";
                 frame.addEventListener("load", () => {
